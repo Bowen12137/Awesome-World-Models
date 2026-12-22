@@ -188,6 +188,7 @@ Primary research papers whose core contribution is broadly reusable across domai
 | **DiWA** | `-` | [![arXiv](https://img.shields.io/badge/arXiv-2508.03645-b31b1b.svg)](https://arxiv.org/abs/2508.03645) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://diwa.cs.uni-freiburg.de) |
 | **LVP** | `-` | [![arXiv](https://img.shields.io/badge/arXiv-2512.15840-b31b1b.svg)](https://arxiv.org/abs/2512.15840) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://www.boyuan.space/large-video-planner/) |
 | ⭐ **LDA-1B** | `-` | [![arXiv](https://img.shields.io/badge/arXiv-2602.12215-b31b1b.svg)](https://arxiv.org/abs/2602.12215) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://pku-epic.github.io/LDA/) [![Code](https://img.shields.io/badge/Code-GitHub-green)](https://github.com/jiangranlv/latent-dynamics-action) |
+| **Ψ-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model** | `arXiv 2026` | [![arXiv](https://img.shields.io/badge/arXiv-2610.32177-b31b1b.svg)](https://arxiv.org/abs/2610.32177) [![Website](https://img.shields.io/badge/Website-Link-blue)](https://neuroailab.github.io/psi-website/blog/psi-0-6.html) [![GitHub](https://img.shields.io/badge/Repo-GitHub-green)](https://github.com/neuroailab/psi-0.6) |
 
 ---
 
